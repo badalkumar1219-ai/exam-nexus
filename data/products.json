@@ -1,0 +1,258 @@
+[
+  {
+    "id": "fizzypop-classic-cola",
+    "name": "FizzyPop Classic Cola",
+    "tagline": "Bold caramel-spice sparkle chilled at 2°C",
+    "category": "cola",
+    "categoryLabel": "Classic Colas",
+    "badge": "BESTSELLER",
+    "badgeTone": "purple",
+    "rating": 4.9,
+    "reviewsCount": 2480,
+    "sugarFree": false,
+    "calories": "126 kcal",
+    "flavorNotes": ["Caramel", "Kola Nut", "Crisp Fizz"],
+    "themeColor": "#813588",
+    "accentColor": "#E52B50",
+    "bottleStyle": "cola",
+    "variants": [
+      { "id": "300ml-can", "label": "300ml Can", "price": 40, "mrp": 45 },
+      { "id": "750ml-btl", "label": "750ml Bottle", "price": 75, "mrp": 85 },
+      { "id": "6-pack", "label": "6-Pack Cans", "price": 220, "mrp": 270 }
+    ]
+  },
+  {
+    "id": "fizzx-zero-cola",
+    "name": "FizzX Zero Sugar Cola",
+    "tagline": "All the classic cola punch with zero sugar",
+    "category": "zero-sugar",
+    "categoryLabel": "Zero Sugar",
+    "badge": "0G SUGAR",
+    "badgeTone": "teal",
+    "rating": 4.8,
+    "reviewsCount": 1640,
+    "sugarFree": true,
+    "calories": "0 kcal",
+    "flavorNotes": ["Deep Cola", "Vanilla Hint", "Zero Cal"],
+    "themeColor": "#2D2A32",
+    "accentColor": "#1F7995",
+    "bottleStyle": "zero-cola",
+    "variants": [
+      { "id": "300ml-can", "label": "300ml Can", "price": 45, "mrp": 50 },
+      { "id": "750ml-btl", "label": "750ml Bottle", "price": 80, "mrp": 90 },
+      { "id": "6-pack", "label": "6-Pack Cans", "price": 250, "mrp": 300 }
+    ]
+  },
+  {
+    "id": "zesty-nimbu-fizz",
+    "name": "ZestyNimbu Lemon Spark",
+    "tagline": "Sharp lime tang meets ultra-crisp micro-bubbles",
+    "category": "citrus",
+    "categoryLabel": "Citrus & Lemon",
+    "badge": "SUMMER HIT",
+    "badgeTone": "amber",
+    "rating": 4.9,
+    "reviewsCount": 1920,
+    "sugarFree": false,
+    "calories": "98 kcal",
+    "flavorNotes": ["Fresh Lime", "Zest", "Mint Finish"],
+    "themeColor": "#16A34A",
+    "accentColor": "#FFAB27",
+    "bottleStyle": "lemon",
+    "variants": [
+      { "id": "300ml-can", "label": "300ml Can", "price": 35, "mrp": 40 },
+      { "id": "750ml-btl", "label": "750ml Bottle", "price": 70, "mrp": 80 },
+      { "id": "6-pack", "label": "6-Pack Cans", "price": 195, "mrp": 240 }
+    ]
+  },
+  {
+    "id": "alphonso-mango-burst",
+    "name": "Alphonso Mango Burst",
+    "tagline": "Real Ratnagiri mango pulp with sparkling lift",
+    "category": "fruit",
+    "categoryLabel": "Fruit Coolers",
+    "badge": "REAL PULP",
+    "badgeTone": "orange",
+    "rating": 4.8,
+    "reviewsCount": 1350,
+    "sugarFree": false,
+    "calories": "135 kcal",
+    "flavorNotes": ["Alphonso Mango", "Juicy", "Tropical"],
+    "themeColor": "#F97316",
+    "accentColor": "#FFAB27",
+    "bottleStyle": "mango",
+    "variants": [
+      { "id": "300ml-can", "label": "300ml Can", "price": 45, "mrp": 50 },
+      { "id": "750ml-btl", "label": "750ml Bottle", "price": 85, "mrp": 95 },
+      { "id": "6-pack", "label": "6-Pack Cans", "price": 245, "mrp": 300 }
+    ]
+  },
+  {
+    "id": "berryblast-pink-fizz",
+    "name": "BerryBlast Pink Fizz",
+    "tagline": "Cranberry, wild raspberry & chilled hibiscus",
+    "category": "fruit",
+    "categoryLabel": "Fruit Coolers",
+    "badge": "TRENDING",
+    "badgeTone": "pink",
+    "rating": 4.7,
+    "reviewsCount": 980,
+    "sugarFree": false,
+    "calories": "110 kcal",
+    "flavorNotes": ["Raspberry", "Cranberry", "Floral"],
+    "themeColor": "#F05B83",
+    "accentColor": "#813588",
+    "bottleStyle": "berry",
+    "variants": [
+      { "id": "300ml-can", "label": "300ml Can", "price": 50, "mrp": 55 },
+      { "id": "750ml-btl", "label": "750ml Bottle", "price": 95, "mrp": 110 },
+      { "id": "6-pack", "label": "6-Pack Cans", "price": 275, "mrp": 330 }
+    ]
+  },
+  {
+    "id": "orange-zing-pop",
+    "name": "Valencia Orange Zing",
+    "tagline": "Sun-ripened citrus pop with velvety bubbles",
+    "category": "citrus",
+    "categoryLabel": "Citrus & Lemon",
+    "badge": "FAN FAVORITE",
+    "badgeTone": "orange",
+    "rating": 4.7,
+    "reviewsCount": 1120,
+    "sugarFree": false,
+    "calories": "118 kcal",
+    "flavorNotes": ["Sweet Orange", "Citrus Oil", "Bright"],
+    "themeColor": "#EA580C",
+    "accentColor": "#FDBA74",
+    "bottleStyle": "orange",
+    "variants": [
+      { "id": "300ml-can", "label": "300ml Can", "price": 40, "mrp": 45 },
+      { "id": "750ml-btl", "label": "750ml Bottle", "price": 75, "mrp": 85 },
+      { "id": "6-pack", "label": "6-Pack Cans", "price": 220, "mrp": 270 }
+    ]
+  },
+  {
+    "id": "jeera-masala-spark",
+    "name": "Jeera Masala Spark",
+    "tagline": "Roasted cumin, black salt & tangy lemon soda",
+    "category": "cola",
+    "categoryLabel": "Classic Colas",
+    "badge": "DESI CRAFT",
+    "badgeTone": "purple",
+    "rating": 4.9,
+    "reviewsCount": 2110,
+    "sugarFree": false,
+    "calories": "88 kcal",
+    "flavorNotes": ["Roasted Jeera", "Kala Namak", "Tangy"],
+    "themeColor": "#6D28D9",
+    "accentColor": "#F59E0B",
+    "bottleStyle": "jeera",
+    "variants": [
+      { "id": "250ml-btl", "label": "250ml Bottle", "price": 35, "mrp": 40 },
+      { "id": "6-pack", "label": "6-Pack Bottles", "price": 195, "mrp": 240 }
+    ]
+  },
+  {
+    "id": "voltrush-berry-energy",
+    "name": "VoltRush Berry Charge",
+    "tagline": "Natural caffeine, B-vitamins & zero crash lift",
+    "category": "energy",
+    "categoryLabel": "Energy & Hydration",
+    "badge": "ENERGY BOOST",
+    "badgeTone": "pink",
+    "rating": 4.8,
+    "reviewsCount": 890,
+    "sugarFree": true,
+    "calories": "15 kcal",
+    "flavorNotes": ["Blueberry", "Guarana", "Electrolytes"],
+    "themeColor": "#501C58",
+    "accentColor": "#F05B83",
+    "bottleStyle": "energy",
+    "variants": [
+      { "id": "330ml-can", "label": "330ml Sleek Can", "price": 110, "mrp": 125 },
+      { "id": "4-pack", "label": "4-Pack Cans", "price": 410, "mrp": 500 }
+    ]
+  },
+  {
+    "id": "aqualyte-citrus-freeze",
+    "name": "AquaLyte Glacier Freeze",
+    "tagline": "Isotonic hydration cooler with zero added sugar",
+    "category": "zero-sugar",
+    "categoryLabel": "Zero Sugar",
+    "badge": "HYDRATION",
+    "badgeTone": "teal",
+    "rating": 4.8,
+    "reviewsCount": 760,
+    "sugarFree": true,
+    "calories": "10 kcal",
+    "flavorNotes": ["Glacier Mint", "Yuzu", "Minerals"],
+    "themeColor": "#0E7490",
+    "accentColor": "#38BDF8",
+    "bottleStyle": "aqua",
+    "variants": [
+      { "id": "500ml-btl", "label": "500ml Sport Cap", "price": 60, "mrp": 70 },
+      { "id": "6-pack", "label": "6-Pack Sport", "price": 330, "mrp": 420 }
+    ]
+  },
+  {
+    "id": "house-party-mega-crate",
+    "name": "House Party Mega Crate",
+    "tagline": "12 assorted chilled cans + reusable ice cooler bag",
+    "category": "combos",
+    "categoryLabel": "Party Combos",
+    "badge": "SAVE 18%",
+    "badgeTone": "purple",
+    "rating": 4.9,
+    "reviewsCount": 1430,
+    "sugarFree": false,
+    "calories": "Assorted",
+    "flavorNotes": ["4x Cola", "4x Lemon", "4x Berry & Mango"],
+    "themeColor": "#813588",
+    "accentColor": "#FF9400",
+    "bottleStyle": "combo-party",
+    "variants": [
+      { "id": "12-pack", "label": "12-Can Chilled Box", "price": 460, "mrp": 560 },
+      { "id": "24-pack", "label": "24-Can Mega Crate", "price": 880, "mrp": 1120 }
+    ]
+  },
+  {
+    "id": "zero-guilt-wellness-box",
+    "name": "Zero-Guilt Wellness Pack",
+    "tagline": "8 zero-sugar colas, energy & hydration cans",
+    "category": "combos",
+    "categoryLabel": "Party Combos",
+    "badge": "0G SUGAR BOX",
+    "badgeTone": "teal",
+    "rating": 4.8,
+    "reviewsCount": 620,
+    "sugarFree": true,
+    "calories": "0–15 kcal",
+    "flavorNotes": ["4x FizzX Zero", "2x AquaLyte", "2x VoltRush"],
+    "themeColor": "#1F7995",
+    "accentColor": "#813588",
+    "bottleStyle": "combo-zero",
+    "variants": [
+      { "id": "8-pack", "label": "8-Can Assorted Box", "price": 390, "mrp": 470 }
+    ]
+  },
+  {
+    "id": "weekend-movie-box",
+    "name": "Weekend Movie Night Box",
+    "tagline": "6 chilled 750ml sharing bottles + instant ice gel",
+    "category": "combos",
+    "categoryLabel": "Party Combos",
+    "badge": "FAMILY PACK",
+    "badgeTone": "orange",
+    "rating": 4.9,
+    "reviewsCount": 1050,
+    "sugarFree": false,
+    "calories": "Assorted",
+    "flavorNotes": ["2x Cola", "2x Lemon", "1x Mango", "1x Orange"],
+    "themeColor": "#FF7A00",
+    "accentColor": "#813588",
+    "bottleStyle": "combo-movie",
+    "variants": [
+      { "id": "6-btl-box", "label": "6x 750ml Chilled Box", "price": 420, "mrp": 510 }
+    ]
+  }
+]

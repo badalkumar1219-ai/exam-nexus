@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHILLBUZZ — Chilled Cold Drinks &amp; Sparkling Coolers Delivered in 15 Mins</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation (BYJU'S Style White Header) -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="ChillBuzz Home">
+        <span class="brand-mark">
+          <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#813588" />
+            <path d="M13 10h10l-1.2 15.5a2 2 0 0 1-2 1.8h-3.6a2 2 0 0 1-2-1.8L13 10z" fill="#FFFFFF" />
+            <circle cx="17" cy="16" r="1.5" fill="#FF9400" />
+            <circle cx="20" cy="20" r="1.2" fill="#F05B83" />
+            <circle cx="16.5" cy="22.5" r="1" fill="#813588" />
+            <path d="M21 7l3-2" stroke="#FFAB27" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>CHILLBUZZ</strong>
+          <small>The Cold Drink App</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <div class="nav-dropdown">
+          <button class="nav-link dropdown-trigger" type="button" data-scroll="catalog">
+            Cold Drinks <span class="caret">▾</span>
+          </button>
+          <div class="dropdown-menu">
+            <button type="button" data-filter="cola">Classic Colas &amp; Masala</button>
+            <button type="button" data-filter="citrus">Citrus &amp; Lemon</button>
+            <button type="button" data-filter="fruit">Real Fruit Coolers</button>
+            <button type="button" data-filter="energy">Energy &amp; Hydration</button>
+          </div>
+        </div>
+        <button class="nav-link" type="button" data-filter-scroll="combos">Party Combos</button>
+        <button class="nav-link" type="button" data-filter-scroll="zero-sugar">Zero Sugar</button>
+        <a class="nav-link" href="#advantage">Why ChillBuzz</a>
+        <button class="nav-link" type="button" id="openOrdersBtn">My Orders</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn search-toggle-btn" id="headerSearchFocusBtn" type="button" title="Search drinks" aria-label="Search drinks">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <button class="cart-pill-btn" id="openCartBtn" type="button">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M6 6h15l-1.5 9h-12z" />
+            <path d="M6 6L5 3H2" stroke-linecap="round" />
+            <circle cx="9.5" cy="20" r="1.5" fill="currentColor" />
+            <circle cx="17.5" cy="20" r="1.5" fill="currentColor" />
+          </svg>
+          <span>Cart</span>
+          <span class="cart-count-badge" id="cartCountBadge">0</span>
+        </button>
+
+        <a href="#quick-box" class="header-cta-btn">Quick Order</a>
+
+        <button class="phone-circle-btn" type="button" title="15-Min Express Support: 1800-200-FIZZ" id="supportToastBtn" aria-label="Customer support">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
+          </svg>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav">
+      <button type="button" data-filter-scroll="all">All Cold Drinks</button>
+      <button type="button" data-filter-scroll="cola">Classic Colas</button>
+      <button type="button" data-filter-scroll="combos">Party Combos</button>
+      <button type="button" data-filter-scroll="zero-sugar">Zero Sugar</button>
+      <button type="button" id="mobileOrdersBtn">My Orders</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (Signature BYJU'S Purple Banner + Quick Order Card + Curved Bottom Wave) -->
+    <section class="hero-section">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <span class="shape shape-1"></span>
+        <span class="shape shape-2"></span>
+        <span class="shape shape-3"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-eyebrow">⚡ 15-MIN SUB-ZERO DELIVERY • CODE: FIZZ20</span>
+          <h1>Fall in love with every <span>chilled sip</span></h1>
+          <p class="hero-subtitle">
+            Crafted sparkling colas, real Alphonso mango coolers, zesty nimbu fizz, and zero-sugar
+            refreshers — delivered ice-cold at 2°C straight to your door.
+          </p>
+
+          <div class="hero-trust-row">
+            <div class="trust-pill">
+              <strong>4.9 ★</strong>
+              <span>25,000+ Drink Lovers</span>
+            </div>
+            <div class="trust-pill">
+              <strong>2°C Chilled</strong>
+              <span>Insulated Ice Packs</span>
+            </div>
+            <div class="trust-pill">
+              <strong>Free Delivery</strong>
+              <span>Orders above ₹299</span>
+            </div>
+          </div>
+
+          <div class="hero-visual-stage" aria-hidden="true">
+            <div id="heroIllustrationMount"></div>
+            <div class="floating-offer-tag">
+              <span class="offer-dot"></span>
+              <span>Flat <strong>20% OFF</strong> with <code>FIZZ20</code></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BYJU'S-Style Elevated White Lead/Quick-Order Card -->
+        <div class="hero-card-wrap" id="quick-box">
+          <div class="hero-order-card">
+            <div class="card-head">
+              <h2>Build Your Chilled Box</h2>
+              <p>Pick your pack &amp; get it ice-cold in 15 mins</p>
+            </div>
+
+            <div class="mode-tabs" role="tablist" aria-label="Order Mode">
+              <button type="button" class="mode-tab active" data-mode="single">Single Packs</button>
+              <button type="button" class="mode-tab" data-mode="party">Party Combos</button>
+            </div>
+
+            <form id="quickOrderForm" class="quick-form">
+              <div class="form-group">
+                <label for="qoName">Your Name</label>
+                <input id="qoName" type="text" placeholder="Enter your name" required />
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="qoPhone">Mobile Number</label>
+                  <input id="qoPhone" type="tel" placeholder="10-digit mobile" maxlength="10" required />
+                </div>
+                <div class="form-group">
+                  <label for="qoPincode">Delivery Pincode</label>
+                  <input id="qoPincode" type="text" placeholder="e.g. 560001" maxlength="6" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="qoCategory">Select Drink Mood</label>
+                <select id="qoCategory">
+                  <option value="fizzypop-classic-cola">Classic Cola &amp; Caramel Fizz</option>
+                  <option value="zesty-nimbu-fizz">Zesty Nimbu Lemon Spark</option>
+                  <option value="alphonso-mango-burst">Alphonso Mango Burst</option>
+                  <option value="fizzx-zero-cola">Zero Sugar Cola (0 kcal)</option>
+                  <option value="house-party-mega-crate">House Party Mega Crate (12 Cans)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="qoPack">Pack Size</label>
+                <select id="qoPack">
+                  <option value="last">Value Multi-Pack (Best Savings)</option>
+                  <option value="first">Single Chilled Can / Bottle</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn-gradient-cta">
+                Add Chilled Box to Cart →
+              </button>
+              <p class="form-footnote">100% chilled guarantee • Pay via UPI, Card or Cash on Delivery</p>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Classic BYJU'S Curved White Wave Transition -->
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 86" preserveAspectRatio="none">
+          <path d="M0,32 C360,92 1080,0 1440,56 L1440,86 L0,86 Z" fill="#FFFFFF" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 2: BYJU'S-Style "Comprehensive Cold Drink Programs" Featured Split Cards -->
+    <section class="collections-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Comprehensive cold drink collections for every mood</h2>
+          <p>Handpicked fizz, real fruit coolers, and party packs crafted for instant refreshment</p>
+        </div>
+
+        <div class="featured-split-grid">
+          <article class="featured-program-card lavender-tint">
+            <span class="program-badge badge-purple">EVERYDAY CLASSICS</span>
+            <div class="program-card-body">
+              <div class="program-art" id="featuredArt1"></div>
+              <div class="program-info">
+                <h3>Classic Colas &amp; Citrus Fizz</h3>
+                <p>Triple-filtered carbonation with bold kola spice, roasted jeera, and fresh Sicilian lime.</p>
+                <ul class="program-bullets">
+                  <li>Chilled 300ml cans &amp; 750ml family bottles</li>
+                  <li>Starting at just <strong>₹35</strong> per bottle</li>
+                </ul>
+                <div class="program-actions">
+                  <button type="button" class="btn-purple-solid" data-filter-scroll="cola">Explore Classics</button>
+                  <button type="button" class="btn-link-purple" data-quick-add="fizzypop-classic-cola">+ Quick Add Cola</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="featured-program-card peach-tint">
+            <span class="program-badge badge-orange">PARTY &amp; ZERO SUGAR</span>
+            <div class="program-card-body">
+              <div class="program-art" id="featuredArt2"></div>
+              <div class="program-info">
+                <h3>Mega Party Crates &amp; Zero-Cal Boxes</h3>
+                <p>Curated 8-can and 12-can chilled boxes packed with reusable thermal ice gel pouches.</p>
+                <ul class="program-bullets">
+                  <li>Save up to <strong>18% OFF</strong> on multi-can crates</li>
+                  <li>Includes 0g sugar &amp; fruit fizz assortments</li>
+                </ul>
+                <div class="program-actions">
+                  <button type="button" class="btn-gradient-sm" data-filter-scroll="combos">Shop Party Boxes</button>
+                  <button type="button" class="btn-link-purple" data-quick-add="house-party-mega-crate">+ Quick Add Crate</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 3 Compact Exam-Style Category Quick Cards -->
+        <div class="mini-category-grid">
+          <button type="button" class="mini-cat-card" data-filter-scroll="fruit">
+            <span class="mini-cat-pill pill-pink">REAL FRUIT PULP</span>
+            <h4>Fruit Coolers</h4>
+            <p>Alphonso Mango &amp; Berry Hibiscus →</p>
+          </button>
+          <button type="button" class="mini-cat-card" data-filter-scroll="zero-sugar">
+            <span class="mini-cat-pill pill-teal">0G ADDED SUGAR</span>
+            <h4>Zero Sugar &amp; Hydration</h4>
+            <p>Guilt-free FizzX &amp; AquaLyte →</p>
+          </button>
+          <button type="button" class="mini-cat-card" data-filter-scroll="energy">
+            <span class="mini-cat-pill pill-purple">B-VITAMINS + CAFFEINE</span>
+            <h4>VoltRush Energy</h4>
+            <p>Clean focus &amp; zero crash →</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Full Interactive Storefront Catalog -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="catalog-topbar">
+          <div>
+            <h2>Shop Chilled Cold Drinks</h2>
+            <p class="catalog-subtitle" id="catalogResultCount">Showing all 12 chilled beverages</p>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#813588" stroke-width="2.2">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
+              </svg>
+              <input id="searchInput" type="search" placeholder="Search cola, mango, zero sugar..." />
+            </div>
+
+            <select id="sortSelect" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="category-pills" id="categoryPills" role="tablist" aria-label="Drink Categories">
+          <button type="button" class="cat-pill active" data-category="all">All Drinks</button>
+          <button type="button" class="cat-pill" data-category="cola">Classic Colas</button>
+          <button type="button" class="cat-pill" data-category="citrus">Citrus &amp; Lemon</button>
+          <button type="button" class="cat-pill" data-category="fruit">Fruit Coolers</button>
+          <button type="button" class="cat-pill" data-category="zero-sugar">Zero Sugar</button>
+          <button type="button" class="cat-pill" data-category="energy">Energy</button>
+          <button type="button" class="cat-pill" data-category="combos">Party Combos</button>
+        </div>
+
+        <!-- Product Cards Grid -->
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: "Get the ChillBuzz Advantage" (BYJU'S 3-Column Feature Block) -->
+    <section class="advantage-section" id="advantage">
+      <div class="container">
+        <div class="section-header">
+          <h2>Get the ChillBuzz advantage</h2>
+          <p>Why thousands switch to our cold-chain beverage platform every weekend</p>
+        </div>
+
+        <div class="advantage-grid">
+          <div class="advantage-card">
+            <div class="adv-icon adv-purple">
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="22" fill="#F3E8F6" />
+                <path d="M24 11v26M14 17l20 14M34 17L14 31" stroke="#813588" stroke-width="2.6" stroke-linecap="round" />
+                <circle cx="24" cy="24" r="4" fill="#FF9400" />
+              </svg>
+            </div>
+            <h3>2°C Sub-Zero Cold Chain</h3>
+            <p>Every order travels in thermal-insulated sleeves with frozen gel packs so your fizz arrives icy cold.</p>
+          </div>
+
+          <div class="advantage-card">
+            <div class="adv-icon adv-orange">
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="22" fill="#FFF3E0" />
+                <path d="M18 14h12l-1.5 20h-9L18 14z" fill="#FF9400" />
+                <circle cx="22" cy="21" r="1.5" fill="#FFF" />
+                <circle cx="26" cy="25" r="1.5" fill="#FFF" />
+                <path d="M27 10l4-3" stroke="#813588" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Real Extracts &amp; Crisp Fizz</h3>
+            <p>From Ratnagiri mango pulp to roasted jeera and zero-cal sweeteners, crafted for clean refreshing taste.</p>
+          </div>
+
+          <div class="advantage-card">
+            <div class="adv-icon adv-pink">
+              <svg width="42" height="42" viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="22" fill="#FCE8EF" />
+                <rect x="13" y="16" width="22" height="16" rx="4" fill="#F05B83" />
+                <path d="M13 22h22" stroke="#FFF" stroke-width="2.2" />
+                <circle cx="24" cy="22" r="3" fill="#FFAB27" />
+              </svg>
+            </div>
+            <h3>Smart Party &amp; Combo Boxes</h3>
+            <p>Mix and match single cans or grab 12-can and 24-can party crates with up to 18% instant bundle savings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Numbers & Customer Reviews (BYJU'S Social Proof Section) -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="stats-strip">
+          <div class="stat-item">
+            <strong>10M+</strong>
+            <span>Bottles Delivered Chilled</span>
+          </div>
+          <div class="stat-item">
+            <strong>4.9 ★</strong>
+            <span>Verified Customer Rating</span>
+          </div>
+          <div class="stat-item">
+            <strong>15 Mins</strong>
+            <span>Average Express Dispatch</span>
+          </div>
+          <div class="stat-item">
+            <strong>50+</strong>
+            <span>Cities Served Daily</span>
+          </div>
+        </div>
+
+        <div class="section-header">
+          <h2>Our drink lovers &amp; party hosts love us</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Ordered the House Party Mega Crate at 9 PM and it arrived in 13 minutes literally frosting cold. The BerryBlast Pink Fizz was everyone's favorite."</p>
+            <div class="reviewer">
+              <span class="avatar av-1">A</span>
+              <div>
+                <strong>Aarav Mehta</strong>
+                <small>Bengaluru • Verified Buyer</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"FizzX Zero Sugar tastes closer to real craft cola than any store brand. Having 6-pack cans delivered in insulated packs is super convenient."</p>
+            <div class="reviewer">
+              <span class="avatar av-2">P</span>
+              <div>
+                <strong>Priya Nair</strong>
+                <small>Mumbai • Zero-Sugar Fan</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>"Jeera Masala Spark + ZestyNimbu is our weekend staple! Love the clean layout, quick variant selector, and instant UPI checkout."</p>
+            <div class="reviewer">
+              <span class="avatar av-3">R</span>
+              <div>
+                <strong>Rohan Kapoor</strong>
+                <small>New Delhi • Verified Buyer</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Coupon Promo Banner -->
+    <section class="promo-banner-section">
+      <div class="container">
+        <div class="promo-banner-card">
+          <div>
+            <span class="promo-tag">LIMITED OFFER</span>
+            <h3>Get 20% OFF your chilled order with code <code>FIZZ20</code></h3>
+            <p>Valid on orders above ₹200 • Also try <code>CHILL50</code> for flat ₹50 off above ₹250.</p>
+          </div>
+          <div class="promo-actions">
+            <button type="button" class="btn-white-purple" id="copyCouponBtn">Apply FIZZ20 &amp; Shop</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- BYJU'S-Style Deep Purple Multi-Column Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-text white">
+          <strong>CHILLBUZZ</strong>
+          <small>Sub-Zero Cold Drink Store</small>
+        </div>
+        <p>Delivering ice-cold colas, real fruit coolers, energy drinks, and party crates in 15 minutes.</p>
+        <div class="payment-badges">
+          <span>UPI</span>
+          <span>Cards</span>
+          <span>Cash on Delivery</span>
+        </div>
+      </div>
+
+      <div>
+        <h4>COLD DRINKS</h4>
+        <ul>
+          <li><button type="button" data-filter-scroll="cola">Classic Colas</button></li>
+          <li><button type="button" data-filter-scroll="citrus">Citrus &amp; Lemon</button></li>
+          <li><button type="button" data-filter-scroll="fruit">Alphonso Mango &amp; Berry</button></li>
+          <li><button type="button" data-filter-scroll="zero-sugar">Zero Sugar Range</button></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>PACKS &amp; COMBOS</h4>
+        <ul>
+          <li><button type="button" data-filter-scroll="combos">House Party Mega Crate</button></li>
+          <li><button type="button" data-filter-scroll="combos">Zero-Guilt Wellness Pack</button></li>
+          <li><button type="button" data-filter-scroll="combos">Weekend Movie Night Box</button></li>
+          <li><button type="button" data-filter-scroll="energy">VoltRush Energy Packs</button></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>SUPPORT</h4>
+        <ul>
+          <li><span>Toll Free: 1800-200-FIZZ</span></li>
+          <li><span>Chilled Guarantee (2°C)</span></li>
+          <li><button type="button" id="footerOrdersBtn">Track My Orders</button></li>
+          <li><span>support@chillbuzz.example</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 ChillBuzz Beverages Pvt. Ltd. All rights reserved.</span>
+        <span>Inspired by BYJU'S Design System</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <div>
+        <h3>Your Chilled Cart</h3>
+        <small id="cartDeliveryStatus">Add ₹299 for FREE chilled delivery</small>
+      </div>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="delivery-progress-wrap">
+      <div class="delivery-progress-bar">
+        <div class="delivery-progress-fill" id="deliveryProgressFill"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer" id="cartFooter">
+      <div class="coupon-box">
+        <input type="text" id="couponInput" placeholder="Enter coupon (FIZZ20 or CHILL50)" />
+        <button type="button" id="applyCouponBtn">Apply</button>
+      </div>
+      <div class="coupon-hints">
+        <button type="button" class="chip-coupon" data-coupon="FIZZ20">FIZZ20 (20% off)</button>
+        <button type="button" class="chip-coupon" data-coupon="CHILL50">CHILL50 (₹50 off)</button>
+      </div>
+      <p class="coupon-msg" id="couponMessage"></p>
+
+      <div class="bill-summary">
+        <div class="bill-row"><span>Item Subtotal</span><strong id="billSubtotal">₹0</strong></div>
+        <div class="bill-row discount-row" id="billDiscountRow" hidden>
+          <span>Coupon Discount</span><strong id="billDiscount">-₹0</strong>
+        </div>
+        <div class="bill-row"><span>2°C Chilled Delivery</span><strong id="billDelivery">₹29</strong></div>
+        <div class="bill-row total-row"><span>Total Payable</span><strong id="billTotal">₹0</strong></div>
+      </div>
+
+      <button type="button" class="btn-gradient-cta" id="proceedCheckoutBtn">
+        Proceed to Checkout →
+      </button>
+    </div>
+  </aside>
+
+  <!-- Product Quick View Modal -->
+  <div class="modal-backdrop" id="quickViewModal" hidden>
+    <div class="modal-card quick-view-card">
+      <button type="button" class="close-btn modal-close" id="closeQuickViewBtn" aria-label="Close quick view">✕</button>
+      <div id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- Checkout & Order Confirmation Modal -->
+  <div class="modal-backdrop" id="checkoutModal" hidden>
+    <div class="modal-card checkout-card">
+      <button type="button" class="close-btn modal-close" id="closeCheckoutBtn" aria-label="Close checkout">✕</button>
+      <div id="checkoutFormView">
+        <div class="modal-head">
+          <span class="program-badge badge-purple">15-MIN EXPRESS CHECKOUT</span>
+          <h3>Complete Your Chilled Order</h3>
+          <p>Dispatched in thermal ice sleeves straight from our cold hub</p>
+        </div>
+
+        <form id="checkoutForm" class="checkout-form">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="coName">Full Name</label>
+              <input id="coName" type="text" placeholder="e.g. Aarav Mehta" required />
+            </div>
+            <div class="form-group">
+              <label for="coPhone">Mobile Number</label>
+              <input id="coPhone" type="tel" placeholder="10-digit mobile" maxlength="10" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="coAddress">Delivery Address (Flat / Street / Landmark)</label>
+            <textarea id="coAddress" rows="2" placeholder="Apartment, Street, Area" required></textarea>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="coPincode">Pincode</label>
+              <input id="coPincode" type="text" placeholder="e.g. 560001" maxlength="6" required />
+            </div>
+            <div class="form-group">
+              <label for="coPayment">Payment Method</label>
+              <select id="coPayment">
+                <option value="UPI">UPI (GPay / PhonePe / Paytm)</option>
+                <option value="Card">Credit / Debit Card</option>
+                <option value="COD">Cash on Delivery</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="checkout-summary-box" id="checkoutSummaryBox"></div>
+          <p class="form-error" id="checkoutError" hidden></p>
+
+          <button type="submit" class="btn-gradient-cta" id="placeOrderBtn">
+            Place Chilled Order Now →
+          </button>
+        </form>
+      </div>
+      <div id="orderSuccessView" hidden></div>
+    </div>
+  </div>
+
+  <!-- Order History Modal -->
+  <div class="modal-backdrop" id="ordersModal" hidden>
+    <div class="modal-card orders-card">
+      <button type="button" class="close-btn modal-close" id="closeOrdersBtn" aria-label="Close orders">✕</button>
+      <div class="modal-head">
+        <span class="program-badge badge-orange">LIVE TRACKING</span>
+        <h3>Your Recent Chilled Orders</h3>
+      </div>
+      <div id="ordersListContainer" class="orders-list"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

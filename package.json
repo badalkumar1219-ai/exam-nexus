@@ -1,0 +1,11 @@
+{
+  "name": "byjus-style-colddrink-store",
+  "version": "1.0.0",
+  "description": "ChillBuzz - Cold Drink E-Commerce Platform with BYJU'S-inspired UI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["ecommerce", "colddrinks", "beverages"],
+  "license": "MIT"
+}
